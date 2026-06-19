@@ -1,0 +1,22 @@
+# Virtual Environment
+venv/
+.venv/
+ENV/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local IDE configuration
+.vscode/
+.idea/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Large raw datasets (optional, upload if <100MB but good practice to ignore if too large)
+# data/raw/kopdes_flat.csv
