@@ -431,6 +431,60 @@
             margin-top: 10px;
             font-weight: 500;
         }
+    
+        /* Print styling for PDF conversion */
+        @media print {
+            @page {
+                size: 13.333in 7.5in; /* Match 16:9 widescreen ratio */
+                margin: 0;
+            }
+            body {
+                overflow: visible !important;
+                height: auto !important;
+                width: auto !important;
+                background-color: #0f172a !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+            .presentation-container {
+                height: auto !important;
+                display: block !important;
+            }
+            .presentation-header, 
+            .presentation-footer, 
+            .sidebar-toc, 
+            .btn-toc-toggle,
+            #btn-prev,
+            #btn-next {
+                display: none !important;
+            }
+            .slides-viewport {
+                display: block !important;
+                overflow: visible !important;
+                height: auto !important;
+            }
+            .slide {
+                position: relative !important;
+                opacity: 1 !important;
+                transform: none !important;
+                display: flex !important;
+                page-break-after: always !important;
+                break-after: page !important;
+                page-break-inside: avoid !important;
+                break-inside: avoid !important;
+                height: 100vh !important;
+                width: 100vw !important;
+                padding: 60px 80px !important;
+                background-color: #0f172a !important;
+                box-sizing: border-box !important;
+            }
+            .glass-card {
+                background: rgba(30, 41, 59, 0.7) !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+        }
+
     </style>
 </head>
 <body>
